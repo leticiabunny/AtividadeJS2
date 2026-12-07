@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operadores Lógicos - Atividade 3</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header class="topo">
+        <h1>Operadores Lógicos</h1>
+        <p>Atividade 3 (Material 2 - 47) · <a href="../index.html">← voltar</a></p>
+    </header>
+
+    <main class="conteudo">
+        <p class="enunciado">Qual será o resultado? <code>&amp;&amp;</code> (E) só é true se as duas partes forem true; <code>||</code> (OU) basta uma; <code>!</code> (NÃO) inverte.</p>
+
+        <div class="duas-colunas">
+            <div>
+                <h2>Código (script.js)</h2>
+                <pre>// Operadores lógicos: &amp;&amp; (E), || (OU), ! (NÃO)
+
+let idade = 25;
+let temCarteira = false;
+
+console.log(&quot;idade &gt;= 18 &amp;&amp; temCarteira →&quot;, idade &gt;= 18 &amp;&amp; temCarteira);
+// true &amp;&amp; false = false  (com &amp;&amp;, as DUAS partes precisam ser verdadeiras)
+
+console.log(&quot;idade &gt;= 18 || temCarteira →&quot;, idade &gt;= 18 || temCarteira);
+// true || false = true   (com ||, basta UMA parte ser verdadeira)
+
+console.log(&quot;!temCarteira →&quot;, !temCarteira);
+// !false = true          (o ! inverte o valor)
+
+console.log(&quot;idade &gt;= 18 &amp;&amp; !temCarteira →&quot;, idade &gt;= 18 &amp;&amp; !temCarteira);
+// true &amp;&amp; true = true
+</pre>
+            </div>
+            <div>
+                <h2>Resultado do console</h2>
+                <div id="console-tela"></div>
+            </div>
+        </div>
+
+        <p class="dica">Para ver no console de verdade: aperte <kbd>F12</kbd> (ou botão direito → Inspecionar) e clique na aba <b>Console</b>.</p>
+    </main>
+
+    <!-- Primeiro o arquivo que mostra o console na tela, depois o script da atividade -->
+    <script src="../console-na-tela.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

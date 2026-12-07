@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lógicos com Parênteses - Atividade 4</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header class="topo">
+        <h1>Lógicos com Parênteses</h1>
+        <p>Atividade 4 (Material 2 - 48) · <a href="../index.html">← voltar</a></p>
+    </header>
+
+    <main class="conteudo">
+        <p class="enunciado">Qual será o resultado? Os parênteses são resolvidos primeiro. Dicas: use <code>===</code> e <code>!==</code>, use parênteses para deixar claro e teste cada operação separadamente.</p>
+
+        <div class="duas-colunas">
+            <div>
+                <h2>Código (script.js)</h2>
+                <pre>// Operadores lógicos com parênteses
+
+let idade = 17;
+let temCarteira = false;
+let comPais = true;
+
+console.log(&quot;idade &gt;= 18 &amp;&amp; temCarteira →&quot;, idade &gt;= 18 &amp;&amp; temCarteira);
+// false &amp;&amp; false = false
+
+console.log(&quot;idade &gt;= 18 || comPais →&quot;, idade &gt;= 18 || comPais);
+// false || true = true
+
+console.log(&quot;!temCarteira →&quot;, !temCarteira);
+// !false = true
+
+console.log(&quot;idade &gt;= 18 &amp;&amp; (temCarteira || comPais) →&quot;, idade &gt;= 18 &amp;&amp; (temCarteira || comPais));
+// Primeiro os parênteses: (false || true) = true
+// Depois: false &amp;&amp; true = false
+
+// Dicas:
+// - Use === em vez de == (mais seguro)
+// - Use !== em vez de != (mais seguro)
+// - Use parênteses para deixar claro
+// - Teste cada operação separadamente
+// - console.log() é seu amigo!
+</pre>
+            </div>
+            <div>
+                <h2>Resultado do console</h2>
+                <div id="console-tela"></div>
+            </div>
+        </div>
+
+        <p class="dica">Para ver no console de verdade: aperte <kbd>F12</kbd> (ou botão direito → Inspecionar) e clique na aba <b>Console</b>.</p>
+    </main>
+
+    <!-- Primeiro o arquivo que mostra o console na tela, depois o script da atividade -->
+    <script src="../console-na-tela.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

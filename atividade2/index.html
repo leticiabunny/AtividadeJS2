@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operadores de Comparação - Atividade 2</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header class="topo">
+        <h1>Operadores de Comparação</h1>
+        <p>Atividade 2 (Material 2 - 29) · <a href="../index.html">← voltar</a></p>
+    </header>
+
+    <main class="conteudo">
+        <p class="enunciado">Qual será o resultado? Comparações sempre retornam <code>true</code> ou <code>false</code>. O <code>===</code> compara valor <b>e</b> tipo; o <code>!=</code> converte os tipos antes de comparar.</p>
+
+        <div class="duas-colunas">
+            <div>
+                <h2>Código (script.js)</h2>
+                <pre>// Operadores de comparação (o resultado é sempre true ou false)
+
+console.log(&quot;a- 10 &gt; 5 →&quot;, 10 &gt; 5);         // true  (10 é maior que 5)
+console.log(&quot;b- 3 === 3 →&quot;, 3 === 3);       // true  (mesmo valor e mesmo tipo)
+console.log(&quot;c- 7 &lt;= 5 →&quot;, 7 &lt;= 5);         // false (7 não é menor nem igual a 5)
+console.log(&#x27;d- 10 === &quot;10&quot; →&#x27;, 10 === &quot;10&quot;); // false (número é diferente de texto)
+console.log(&quot;e- 10 !== 5 →&quot;, 10 !== 5);     // true  (10 é diferente de 5)
+console.log(&#x27;f- 5 != &quot;5&quot; →&#x27;, 5 != &quot;5&quot;);     // false (o != converte o texto &quot;5&quot; em número, então eles ficam &quot;iguais&quot;)
+</pre>
+            </div>
+            <div>
+                <h2>Resultado do console</h2>
+                <div id="console-tela"></div>
+            </div>
+        </div>
+
+        <p class="dica">Para ver no console de verdade: aperte <kbd>F12</kbd> (ou botão direito → Inspecionar) e clique na aba <b>Console</b>.</p>
+    </main>
+
+    <!-- Primeiro o arquivo que mostra o console na tela, depois o script da atividade -->
+    <script src="../console-na-tela.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
